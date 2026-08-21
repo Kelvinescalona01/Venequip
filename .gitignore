@@ -11,6 +11,12 @@ out-tsc
 # dependencies
 node_modules
 
+# environment and local application data
+.env
+.env.*
+!.env.example
+artifacts/venequip-informes/app_database.json
+
 # IDEs and editors
 /.idea
 .project
